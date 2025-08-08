@@ -19,6 +19,15 @@ class DaysInMonthTest {
         assertEquals(expectedNoOfDays, days);
     }
 
+    @ParameterizedTest
+    @MethodSource("input")
+    void getDaysV2(Month month, int expectedNoOfDays) {
+        int days = DaysInMonth.getDaysV2(month, 2023);
+        assertEquals(expectedNoOfDays, days);
+    }
+
+
+
 
     private static Stream<Arguments> input() {
         return Stream.of(
